@@ -15,7 +15,7 @@ This may be the result of a flawed erlang installation.  If you built your erlan
 
 # Issue 2: comeonin module build process cannot find make or gcc even if they are installed
 If you see an error similar to this:
-    > Makefile: No such file or directory make: *** No rule to make target Makefile'. Stop. ** (Mix) Could not compile with      "make" (exit status: 2). Depending on your OS, make sure to follow these instructions:
+    > Makefile: No such file or directory make: No rule to make target Makefile. Stop.  (Mix) Could not compile with      "make" (exit status: 2). Depending on your OS, make sure to follow these instructions:
 
 >         Mac OS X: You need to have gcc and make installed. Try running the commands "gcc --version" and / or "make --version". If these programs are not installed, you will be prompted to install them.
 
