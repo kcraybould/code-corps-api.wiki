@@ -15,11 +15,11 @@ This may be the result of a flawed erlang installation.  If you built your erlan
 
 # Issue 2: comeonin module build process cannot find make or gcc even if they are installed
 If you see an error similar to this:
-    > Makefile: No such file or directory make: No rule to make target Makefile. Stop.  (Mix) Could not compile with      "make" (exit status: 2). Depending on your OS, make sure to follow these instructions:
+> Makefile: No such file or directory make: No rule to make target Makefile. Stop.  (Mix) Could not compile with      make (exit status: 2). Depending on your OS, make sure to follow these instructions:
 
->         Mac OS X: You need to have gcc and make installed. Try running the commands "gcc --version" and / or "make --version". If these programs are not installed, you will be prompted to install them.
+>Mac OS X: You need to have gcc and make installed. Try running the commands "gcc --version" and / or "make --version". If these programs are not installed, you will be prompted to install them.
 
->         Linux: You need to have gcc and make installed. If you are using Ubuntu or any other Debian-based system, install the packages "build-essential". Also install "erlang-dev" package if not included in your Erlang/OTP version. If you're on Fedora, run "dnf group install 'Development Tools'".
+>Linux: You need to have gcc and make installed. If you are using Ubuntu or any other Debian-based system, install the packages "build-essential". Also install "erlang-dev" package if not included in your Erlang/OTP version. If you're on Fedora, run "dnf group install 'Development Tools'".
 
 First, follow the instructions here: https://github.com/riverrun/comeonin/wiki/Requirements BUT change this line:
   sudo ln -s /usr/bin/gcc /usr/bin/gcc-4.2 
